@@ -1,0 +1,11 @@
+**/.idea/
+**/node_modules/
+**/dist/
+**/target/
+docker-images/
+*.tar
+*.zip
+/uploads/
+*.log
+.env.local
+.environment.local
